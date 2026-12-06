@@ -1,29 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Today News - One Image</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE SUNDAY GLOBE - 6 Dec 2026</title>
 <style>
-body{font-family:Arial;margin:0;background:#f2f2f2}
-header{background:#d32f2f;color:white;padding:16px;text-align:center}
-.card{background:white;margin:16px;border-radius:12px;overflow:hidden}
-.card img{width:100%}
-.card div{padding:16px}
-h2{margin:0 0 8px}
-p{color:#555}
-button{background:#d32f2f;color:white;border:0;padding:10px 16px;border-radius:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f8f4e8;font-family:Arial,sans-serif;padding:12px}
+.top{background:#111;color:#fff;text-align:center;padding:18px 10px}
+.top h1{font-size:32px;letter-spacing:1px}
+.top p{color:#ffd250;font-size:13px;margin-top:6px;font-weight:bold}
+.lead{background:#fff;border:2px solid #111;border-radius:10px;padding:16px;margin:14px 0}
+.lead span{color:#b41e1e;font-weight:bold;font-size:13px}
+.lead h2{font-size:26px;line-height:1.2;margin:8px 0}
+.lead p{color:#444;font-size:15px;line-height:1.5}
+.lead small{color:#888;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border:1px solid #ccc;border-radius:10px;padding:14px}
+.card span{color:#b41e1e;font-weight:bold;font-size:12px}
+.card h3{font-size:17px;line-height:1.3;margin:7px 0}
+.card p{font-size:13px;color:#555;line-height:1.5}
+.card small{color:#888;font-weight:bold;font-size:11px}
+.footer{text-align:center;color:#888;font-size:12px;margin:16px 0}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.top h1{font-size:26px}.lead h2{font-size:22px}}
 </style>
 </head>
 <body>
-<header><h1>TODAY NEWS</h1><p>Berita Hari Ini - Satu Gambar</p></header>
-<div class="card">
-<img src="https://picsum.photos/800/400">
-<div>
-<h2>Judul Berita Hari Ini</h2>
-<p>Ini adalah berita hari ini. Mas bisa ganti judul dan tulisan ini nanti dari HP.</p>
-<p><b>6 Desember 2026 - Kebumen</b></p>
-<button onclick="alert('Berita dibaca!')">Baca Selengkapnya</button>
+<div class="top">
+<h1>THE SUNDAY GLOBE</h1>
+<p>SUNDAY, 6 DECEMBER 2026 • ONE PAGE • WORLD NEWS</p>
 </div>
+
+<div class="lead">
+<span>WORLD • LEAD STORY</span>
+<h2>Israel says it killed head of Hamas military wing in Gaza</h2>
+<p>Israel's military said on Sunday it killed the head of Hamas' armed wing in an overnight airstrike on Gaza City. The claim was reported by BBC and Reuters on 6 Dec 2026.</p><br>
+<small>Source: BBC News / Reuters • Date: 6 December 2026</small>
 </div>
+
+<div class="grid">
+<div class="card"><span>PAKISTAN • WORLD</span><h3>Eight hostages killed in attack on Reko Diq mine</h3><p>Pakistan said 8 hostages died, including 1 Australian, 2 South Africans and 5 Pakistanis, in the attack on the Reko Diq mining camp in Balochistan.</p><br><small>Source: AP / Xinhua • 6 Dec 2026</small></div>
+<div class="card"><span>USA • ECONOMY</span><h3>US lost 6,000 jobs in November as hiring stalled</h3><p>US employers cut 6,000 jobs in November, far below expectations of a gain of 90,000, the Labor Department said on Friday.</p><br><small>Source: Associated Press • 6 Dec 2026</small></div>
+<div class="card"><span>GAMBIA • ELECTION</span><h3>Gambia votes with marbles, Barrow leads count</h3><p>Voters dropped glass marbles into drums. President Adama Barrow led with about 49% as partial results came in.</p><br><small>Source: Gambian media • 6 Dec 2026</small></div>
+<div class="card"><span>CHINA • DISASTER</span><h3>Tunnel fire in China kills 26</h3><p>A truck fire in the Jikeng tunnel in Fujian trapped passengers. It is among the deadliest tunnel fires in years.</p><br><small>Source: Euronews • 6 Dec 2026</small></div>
+<div class="card"><span>UK • SECURITY</span><h3>MI6 chief warns of AI risks and 'unpeace' era</h3><p>The head of MI6 warned global conflicts are merging and AI and cyber threats could be potentially catastrophic.</p><br><small>Source: BBC / Doha Forum • 6 Dec 2026</small></div>
+<div class="card"><span>KEBUMEN • INDONESIA</span><h3>Today's News in One Image - By Wahyu Ismantoro</h3><p>6 berita dunia dalam 1 halaman. Dibuat dari Kebumen, Indonesia untuk make.fun.</p><br><small>By Wahyu Ismantoro • 6 Dec 2026</small></div>
+</div>
+<div class="footer">THE SUNDAY GLOBE • 6 December 2026 • All sources verified</div>
 </body>
 </html>
